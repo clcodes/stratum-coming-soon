@@ -3,22 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stratum&reg;</title>
+<title>Stratum</title>
 <meta name="description" content="Stratum. Launching early 2027.">
+<meta name="theme-color" content="#231F20">
 <style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
-       font-family:Arial,Helvetica,sans-serif;background:#000;color:#fff;text-align:center}
-  main{padding:2rem;max-width:34rem}
-  h1{font-size:2.8rem;letter-spacing:.2em;margin:0 0 2.5rem;font-weight:700}
-  h1 sup{font-size:.35em;letter-spacing:0;vertical-align:super;margin-left:.15em}
-  .date{font-size:1.4rem;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid #333;
-        border-bottom:1px solid #333;padding:1.2rem 0;margin:0}
+  :root{--black:#231F20;--white:#FFFFFF;--grey:#898D90}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+       background:var(--black);color:var(--white);text-align:center;padding:2rem 1.5rem;
+       font-family:Consolas,"SF Mono","Roboto Mono",Menlo,monospace;-webkit-font-smoothing:antialiased}
+  h1{margin:0 0 3rem}
+  .wordmark{display:block;width:min(30rem,78vw);height:auto;color:var(--white)}
+  .wordmark path{fill:currentColor}
+  .launch{font-size:.95rem;letter-spacing:.12em;text-transform:uppercase;color:var(--white)}
 </style>
 </head>
 <body>
-<main>
-  <h1>STRATUM<sup>&reg;</sup></h1>
-  <div class="date">Launching early 2027</div>
-</main>
+<h1>
+    <svg class="wordmark" role="img" aria-label="Stratum" xmlns="http://www.w3.org/2000/svg" viewBox="160 200 1170 270">
+      <title>Stratum</title>
+      <path d="M404.2,268.15v-37.44h41.38v37.44h39.55v31.25h-39.55v80.37l2.25,2.25h36.18v33.5h-36.74c-26.6,0-43.07-14.08-43.07-40.26v-75.87h-25.99v-31.25h25.99Z"/>
+      <path d="M543.21,268.15v16.47h2.25c5.35-11.12,15.62-17.03,33.78-17.03h20.55v33.78h-20.69c-22.8,0-34.06,11.26-34.06,37.3v76.85h-41.38v-147.37h39.55Z"/>
+      <path d="M675.9,264.77c40.68,0,65.74,18.16,65.74,58.41v92.34h-38.29v-15.2h-2.25c-5.07,8.44-17.45,17.74-45.18,17.74-33.5,0-56.16-16.75-56.16-45.18s23.22-43.07,52.36-46.59l49.83-6.19v-2.67c0-16.05-8.73-23.08-26.6-23.08s-28.01,7.04-29.28,20.41h-38.43v-4.22c2.96-27.59,27.45-45.75,68.27-45.75ZM665.06,387.79c21.4,0,36.88-11.12,36.88-33.92v-6.05l-40.4,5.35c-12.1,1.69-20.55,6.9-20.55,17.31s8.87,17.31,24.07,17.31Z"/>
+      <path d="M768.48,268.15v-37.44h41.38v37.44h39.55v31.25h-39.55v80.37l2.25,2.25h36.18v33.5h-36.74c-26.6,0-43.07-14.08-43.07-40.26v-75.87h-23.46v-31.25h23.46Z"/>
+      <path d="M968.28,415.52v-13.94h-2.25c-9.71,11.82-24.63,16.89-43.64,16.89-35.19,0-56.3-18.44-56.3-54.9v-95.43h41.38v92.06c0,17.03,9.01,25.76,26.18,25.76,18.58,0,33.22-9.99,33.22-35.33v-82.49h41.53v147.37h-40.12Z"/>
+      <path d="M1065.76,268.15v13.93h2.25c5.91-7.88,17.6-16.75,41.95-16.75s36.03,11.4,40.82,20.41h2.25c7.46-10.56,19-20.41,47.58-20.41,31.95,0,50.95,19.14,50.95,50.11v100.08h-40.68v-96.14c0-14.08-7.74-21.82-22.66-21.82-16.05,0-28.57,8.02-28.57,30.26v87.69h-40.82v-96.14c0-14.08-7.6-21.82-22.66-21.82-15.91,0-28.57,8.02-28.57,30.26v87.69h-40.68v-147.37h38.85Z"/>
+      <path d="M1267.23,291.09c0-14.64,11.12-25.76,25.76-25.76s25.76,11.12,25.76,25.76-10.98,25.76-25.76,25.76-25.76-10.98-25.76-25.76ZM1312.55,291.09c0-11.26-8.45-19.85-19.57-19.85s-19.57,8.59-19.57,19.85,8.44,19.99,19.57,19.99,19.57-8.59,19.57-19.99ZM1284.68,276.87h9.99c4.93,0,8.73,3.8,8.73,8.73,0,3.52-1.83,6.34-4.65,7.74l5.77,10.13h-6.05l-5.35-9.29h-2.81v9.29h-5.63v-26.6ZM1290.31,281.94v7.32h3.94c1.97,0,3.52-1.55,3.52-3.66s-1.55-3.66-3.52-3.66h-3.94Z"/>
+      <path d="M314.46,296.72l-23.09-3.94c-22.38-3.66-35.19-9.99-35.19-25.76s14.78-24.35,38.85-24.35c21.55,0,38.92,7.08,42.94,27.46h40.84c-3.51-37.49-32.85-60.68-84.2-60.68s-80.37,24.07-80.37,58.84,23.37,53.07,65.45,60.24l23.08,3.8c23.51,3.94,36.32,9.43,36.32,26.46s-15.06,26.88-41.24,26.88-45.89-9.85-48.14-35.61h-40.26v4.22c1.69,39.27,34.91,64.61,89.1,64.61s82.49-25.34,82.49-62.22-23.93-52.64-66.58-59.96Z"/>
+    </svg>
+</h1>
+<div class="launch">/ Launching early 2027</div>
 </body>
 </html>
