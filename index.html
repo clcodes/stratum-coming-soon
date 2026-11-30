@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-:root{--black:#231F20;--grey:#898D90;--white:#fff;--rule:#898D90;--gl:rgba(137,141,144,.42);--cell:40px}
+:root{--black:#231F20;--grey:#898D90;--white:#fff;--rule:#898D90;--gl:rgba(137,141,144,.5);--cell:clamp(20px,1.95vw,44px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--black);color:var(--white);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.4}
@@ -26,7 +26,7 @@ a:focus-visible{outline:2px solid var(--white);outline-offset:6px}
 .hlogo{display:none;width:min(232px,62vw);height:auto;fill:var(--white)}
 .main{display:flex;flex-direction:column;gap:clamp(24px,3vw,40px);min-width:0}
 .eyebrow{--fs:16px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:10px}
-.panel{flex:1;min-height:220px;--cell:40px;background-image:
+.panel{flex:1;min-height:220px;--cell:clamp(20px,1.95vw,44px);background-image:
  linear-gradient(to right,transparent calc(50% - .5px),var(--gl) calc(50% - .5px),var(--gl) calc(50% + .5px),transparent calc(50% + .5px)),
  linear-gradient(to bottom,transparent calc(50% - .5px),var(--gl) calc(50% - .5px),var(--gl) calc(50% + .5px),transparent calc(50% + .5px));
  background-size:var(--cell) var(--cell);background-repeat:round}
